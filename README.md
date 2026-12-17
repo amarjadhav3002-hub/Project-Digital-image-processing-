@@ -13,4 +13,4 @@ source ~/dip_env/bin/activate
 # 4. Install OpenCV and NumPy inside the active environment
 pip install opencv-python numpy
 # 5. Run program 
-pyrhon3 hsv_tif.py
+python3 hsv_tif.py
